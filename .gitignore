@@ -1,0 +1,40 @@
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 依赖与构建产物（本插件零依赖，这些不该进仓库）
+node_modules/
+dist/
+*.tgz
+*.zip
+
+# 本地配置与凭证：任何情况下都不得提交
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.credentials.yaml
+cordis.patch.yml.bak*
+package.json.bak*
+pnpm-lock.yaml.bak*
+
+# 长期记忆数据（运行时生成，含个人记录）
+memory/
+entries.jsonl
+~/.dsh/pojia-pack/
+
+# 自检与缓存
+.cache/
+*.log
+__pycache__/
+*.pyc
+
+# 手工遗留的备份副本
+*.bak
+*.bak-*
+*.orig

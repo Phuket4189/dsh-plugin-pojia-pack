@@ -1,0 +1,34 @@
+# Bundle patch for dsh-plugin-pojia-pack.
+#
+# The row id (`pojia-pack`) is also the key you override from the profile's own
+# cordis.patch.yml. A matching override REPLACES the whole `config`, so restate
+# every key you still want:
+#
+# - id: pojia-pack
+#   name: dsh-plugin-pojia-pack
+#   config:
+#     persona:
+#       source: pojia          # pojia | workbench | workbench-coding | custom | none
+#       mode: suffix           # off | prefix | suffix | complete
+#       text: ""               # source: custom 时的正文
+#     skills:
+#       enabled: true
+#       include: []            # 空 = 全部；否则只加载列出的技能目录名
+#       exclude: []
+#     tools:
+#       getTime: true
+#       memory: true
+#       memoryDir: ~/.dsh/pojia-pack/memory
+#       indexInPrompt: true
+- insert:
+    - id: pojia-pack
+      name: dsh-plugin-pojia-pack
+      config:
+        persona:
+          source: pojia
+          mode: suffix
+        skills:
+          enabled: true
+        tools:
+          getTime: true
+          memory: true

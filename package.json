@@ -1,0 +1,35 @@
+{
+  "name": "dsh-plugin-pojia-pack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "破甲 / Agent Workbench 提示词与工具包：17 个增量技能、破甲人设提示词、Workbench 内置 agent 提示词，以及 get_time / memory_* 工具。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "assets",
+    "skills",
+    "selftest.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "INSTALL.md"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

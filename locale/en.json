@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pojia Agent Pack",
+    "description": "Ports the Pojia agent package and Agent Workbench assets into Harness: 16 incremental skills, the Pojia / Workbench persona prompts, plus get_time and the memory_* long-term memory tools."
+  }
+}
