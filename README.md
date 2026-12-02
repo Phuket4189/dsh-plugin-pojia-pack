@@ -10,6 +10,7 @@
 [![Skills](https://img.shields.io/badge/skills-17-ff8a3d.svg)]()
 [![Tools](https://img.shields.io/badge/tools-5-ff8a3d.svg)]()
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Phuket4189/dsh-plugin-pojia-pack.svg)](https://github.com/Phuket4189/dsh-plugin-pojia-pack/releases)
 
 **把 17 个技能、破甲人设与 5 个工具，一次性装进 DeepSeek Harness。**
 
