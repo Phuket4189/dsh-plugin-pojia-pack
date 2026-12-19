@@ -15,7 +15,7 @@ import assert from 'node:assert/strict'
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const HERE = fileURLToPath(new URL('.', import.meta.url))
 
@@ -86,7 +86,7 @@ function mockContext() {
   return { ctx, state }
 }
 
-const { apply, name, inject } = await import(join(HERE, 'index.js'))
+const { apply, name, inject } = await import(pathToFileURL(join(HERE, 'index.js')).href)
 assert.equal(name, 'pojia-pack')
 assert.deepEqual(inject, ['tools', 'skills', 'systemPrompt'])
 
