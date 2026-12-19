@@ -1,6 +1,6 @@
 # 安装说明
 
-`dsh-plugin-pojia-pack` 0.1.0 —— 破甲 agent 包的提示词与工具、`get_time` 与长期记忆工具。
+`dsh-plugin-pojia-pack` 0.9.1 —— 破甲 agent 包的提示词与工具、`get_time` 与长期记忆工具。
 
 > **使用本插件进行的一切行为与作者无关。** 详见 [DISCLAIMER.md](DISCLAIMER.md)。
 
@@ -83,7 +83,7 @@ cd "$PROFILE" && "$NODE" "$PNPM" add "$PKG"
 
 | 形态 | 怎么给 |
 |---|---|
-| `.tgz` / `.tar.gz` | 直接给**绝对路径**，例如 `/home/x/Downloads/dsh-plugin-pojia-pack-0.1.0.tgz` |
+| `.tgz` / `.tar.gz` | 直接给**绝对路径**，例如 `/home/x/Downloads/dsh-plugin-pojia-pack-0.9.1.tgz` |
 | 已解压目录 | 给**目录绝对路径**（软链安装） |
 
 不认 `.zip`、不认相对路径（`./xxx` 会被拒）、不认 `~`。
